@@ -9,3 +9,6 @@ Depending on Access control among four unique roles, users can create tickets, a
 - Webapp front end - works in any browser
 - Flask-powered Python middle-man server - securely connects the frontend to a postgresql database
 - Postgresql database - 3NF database following standard normalization protocol, developed in pgadmin4
+
+# ERD
+<img width="1435" height="831" alt="erd1" src="https://github.com/user-attachments/assets/f7292b2e-a88e-4532-9113-3de427c7eb67" />
